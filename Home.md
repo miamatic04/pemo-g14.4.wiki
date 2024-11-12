@@ -3,13 +3,15 @@
 ## Fakultet elektrotehnike i računarstva
 # Razmijeni Ulaznice
 Tim: TG14.4
+
 Ime tima: Pemo
-Stella Tomac - voditeljica
-Bartul Šimić
-Antonia Švenjak
-Danijel Živković
-Elena Popović
-Lovro Kekez
-Mia Matić
+
+1. Stella Tomac - voditeljica, backend
+1. Bartul Šimić - backend
+1. Antonia Švenjak - frontend
+1. Danijel Živković - backend, baza podataka
+1. Elena Popović - frontend, dizajn
+1. Lovro Kekez - backend
+1. Mia Matić - frontend
 
 Nastavnik: Vlado Sruk
