@@ -15,3 +15,5 @@ Ime tima: Pemo
 1. Mia Matić - frontend
 
 Nastavnik: Vlado Sruk
+Asistent: Saša Kendjel
+Demonstrator: Jan Komerički
