@@ -5,4 +5,4 @@
 | 0.3 | Dodan popis literature | M.M. | 14.11.2024. |
 | 0.4 | Dodani dijagrami obrazaca uporabe, sekvencijski dijagrami, opisi dijagrama | M.M. | 14.11.2024. |
 | 0.5 | Dodani funkcionalni i nefunkcionalni zahtjevi | M.M. | 14.11.2024. |
-
+| 0.6 | Dodani opis arhitekture | B.Š. | 14.11.2024. |
