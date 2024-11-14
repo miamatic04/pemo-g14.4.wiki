@@ -1,1 +1,1 @@
-Dodan opis arhitekture
+.
