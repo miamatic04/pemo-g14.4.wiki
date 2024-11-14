@@ -3,4 +3,5 @@
 | 0.1 | Napravljen predložak | M.M. | 12.11.2024. |
 | 0.2 | Dodani podatci o bazi podataka | B.Š. | 13.11.2024. |
 | 0.3 | Dodan popis literature | M.M. | 14.11.2024. |
+| 0.4 | Dodani dijagrami obrazaca uporabe, sekvencijski dijagrami, opisi dijagrama | M.M. | 14.11.2024. |
 
