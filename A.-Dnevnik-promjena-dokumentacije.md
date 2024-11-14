@@ -7,3 +7,4 @@
 | 0.5 | Dodani funkcionalni i nefunkcionalni zahtjevi | M.M. | 14.11.2024. |
 | 0.6 | Dodan opis arhitekture | B.Š. | 14.11.2024. |
 | 0.7 | Dodane stavke u opisu projektnog zadatka | S.T. | 14.11.2024. |
+| 0.8 | Dodan prikaz aktivnosti grupe | M.M. | 14.11.2024. |
