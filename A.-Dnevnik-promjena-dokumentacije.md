@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka | Autori | Datum |
 | ------ | ------ | ------ | ------|
 | 0.1 | Napravljen predložak | M.M. | 12.11.2024. |
-| 0.2 | Dodani podatci o bazi podataka | B.Š. | 13.11.2024. |
+| 0.2 | Dodani podaci o bazi podataka | B.Š. | 13.11.2024. |
 | 0.3 | Dodan popis literature | M.M. | 14.11.2024. |
 | 0.4 | Dodani dijagrami obrazaca uporabe, sekvencijski dijagrami, opisi dijagrama | M.M. | 14.11.2024. |
 | 0.5 | Dodani funkcionalni i nefunkcionalni zahtjevi | M.M. | 14.11.2024. |
@@ -9,5 +9,5 @@
 | 0.7 | Dodane stavke u opisu projektnog zadatka | S.T. | 14.11.2024. |
 | 0.8 | Dodan prikaz aktivnosti grupe | M.M. | 14.11.2024. |
 | 0.9 | Dodan dijagram razreda | S.T. | 15.11.2024. |
-| 1.0 | Verzija samo s dijelovima za 1. ciklus | * | 15.11.2024. |
+| 1.0 | Dodani opisi sekvencijskih dijagrama, dodatni opis arhitekture, folderi s originalnim kodovima dijagrama i njihove slike| S.T. | 15.11.2024. |
 
