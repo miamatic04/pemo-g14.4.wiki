@@ -9,4 +9,5 @@
 | 0.7 | Dodane stavke u opisu projektnog zadatka | S.T. | 14.11.2024. |
 | 0.8 | Dodan prikaz aktivnosti grupe | M.M. | 14.11.2024. |
 | 0.9 | Dodan dijagram razreda | S.T. | 15.11.2024. |
+| 1.0 | Verzija samo s dijelovima za 1. ciklus | * | 15.11.2024. |
 
