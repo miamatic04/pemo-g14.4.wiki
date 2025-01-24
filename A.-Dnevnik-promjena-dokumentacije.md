@@ -13,4 +13,4 @@
 | 1.1 | Dodane tehnologije za implementaciju aplikacije i upute za puštanje u pogon | L.K. | 24.01.2025. |
 | 1.2 | Dodani dijagram stanja i dijagram aktivnosti | M.M. | 24.01.2025. |
 | 1.3 | Dopunjen Prikaz aktivnosti grupe | M.M. | 24.01.2025. |
-
+| 1.4 | Dodani dijagrami razmještaja i komponenata| S.T. | 24.01.2025. |
