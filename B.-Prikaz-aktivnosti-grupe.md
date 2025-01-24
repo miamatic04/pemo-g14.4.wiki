@@ -63,18 +63,18 @@
 | Dijagram stanja | 0.5 | | | | | | |
 | Dijagram aktivnosti | 0.5 | | | | | | |
 | Dijagram komponenti | | | | 2 | | | |
-| Korištene tehnologije i alati | | | | | | | |
+| Korištene tehnologije i alati | | | 4 | | | | |
 | Ispitivanje programskog rješenja | | | | | | | 3 |
 | Dijagram razmještaja | | | | 2 | | | |
-| Upute za puštanje u pogon | | | | | | | |
+| Upute za puštanje u pogon | | | 2 | | | | |
 | Dnevnik sastajanja | 0.5 | | | | | | |
 | Zaključak i budući rad | 0.5 | | | | | | |
 | Popis literature | 0.5 | | | | | | |
 | Izrada prezentacije | | | | | | | 6 |
 | Izrada dizajna aplikacije | | | | | | | 25 |
-| Backend | | | 6 | | | 105 | |
-| Frontend | 20 | 65 | | | | | 80 |
-| Puštanje u pogon | | | 20 | | | | |
+| Backend | | | 8 | | | 105 | |
+| Frontend | 20 | 65 | 2 | | | | 80 |
+| Puštanje u pogon | | | 30 | | | | |
 
 
 # Dijagram pregleda promjena
