@@ -64,7 +64,7 @@
 | Dijagram aktivnosti | 1 | | | 1 | | | |
 | Dijagram komponenti | | | | 2 | | | |
 | Korištene tehnologije i alati | | | 4 | | | | |
-| Ispitivanje programskog rješenja | | | | | 20 | | 3 |
+| Ispitivanje programskog rješenja | | | | | 17 | | 3 |
 | Dijagram razmještaja | | | | 2 | | | |
 | Upute za puštanje u pogon | | | 2 | | | | |
 | Dnevnik sastajanja | 0.5 | | | | | | |
