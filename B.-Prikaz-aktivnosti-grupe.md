@@ -78,8 +78,17 @@
 
 
 # Dijagram pregleda promjena
-_Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors._
-# Ključni izazovi i rješenja
+
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/Commits%20over%20time.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/antoniasvenjak's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/archiv0lt's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/danijelzz's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/elena-popovic's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/friez42's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/lovro-kekez's%20Commits.png)
+![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/miamatic04's%20Commits.png)
+
+
 
 Opis izazova:
 * kašnjenje u razvoju pojedinih dijelova
