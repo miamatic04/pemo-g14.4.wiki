@@ -15,3 +15,4 @@
 | 1.3 | Dopunjen Prikaz aktivnosti grupe | M.M. | 24.01.2025. |
 | 1.4 | Dodani dijagrami razmještaja i komponenata| S.T. | 24.01.2025. |
 | 1.5 | Popunjen Zaključak i budući rad | M.M. | 24.01.2025. |
+| 1.6 | Popunjena stranica vezana za ispitivanje programskog rješenja | B.Š | 24.1.2025 |
