@@ -51,7 +51,7 @@
 | Arhitektura i dizajn sustava | | | | 2 | 1 | | |
 | Baza podataka | | | | | 5 | 2 | |
 | Dijagram razreda | | | | 3 | | | |
-| Dijagram stanja | | | | | | | |
+| Dijagram stanja | 0.5 | | | | | | |
 | Dijagram aktivnosti | | | | | | | |
 | Dijagram komponenti | | | | | | | |
 | Korištene tehnologije i alati | | | | | | | |
@@ -64,7 +64,7 @@
 | Izrada prezentacije | | | | | | | 3 |
 | Izrada dizajna aplikacije | | | | | | | 8 |
 | Backend | | | 6 | | | 45 | |
-| Frontend | 2 | 12 | | | | | 20 |
+| Frontend | 18 | 12 | | | | | 20 |
 | Puštanje u pogon | | | 20 | | | | |
 
 
