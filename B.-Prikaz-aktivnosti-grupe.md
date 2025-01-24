@@ -70,10 +70,10 @@
 | Dnevnik sastajanja | 0.5 | | | | | | |
 | Zaključak i budući rad | | | | | | | |
 | Popis literature | 0.5 | | | | | | |
-| Izrada prezentacije | | | | | | | 3 |
-| Izrada dizajna aplikacije | | | | | | | 8 |
+| Izrada prezentacije | | | | | | | 6 |
+| Izrada dizajna aplikacije | | | | | | | 25 |
 | Backend | | | 6 | | | 105 | |
-| Frontend | 18 | 12 | | | | | 20 |
+| Frontend | 18 | 12 | | | | | 80 |
 | Puštanje u pogon | | | 20 | | | | |
 
 
