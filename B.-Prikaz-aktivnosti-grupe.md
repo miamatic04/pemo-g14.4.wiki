@@ -88,7 +88,7 @@
 ![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/lovro-kekez's%20Commits.png)
 ![](https://github.com/miamatic04/pemo-g14.4/blob/devdoc/commits/miamatic04's%20Commits.png)
 
-
+# Ključni izazovi i rješenja
 
 Opis izazova:
 * kašnjenje u razvoju pojedinih dijelova
