@@ -71,6 +71,9 @@
 # Dijagram pregleda promjena
 _Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors._
 # Ključni izazovi i rješenja
-* _Zaključno_
-* _Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi)._
-* _Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima._
+Opis izazova:
+* kašnjenje u razvoju pojedinih dijelova
+* poteškoće pri lokalnom pokretanju koda
+* problemi sa uploadom slika na deployanoj aplikaciji
+Rješenja: 
+* efikasnija komunikacija unutar grupe
