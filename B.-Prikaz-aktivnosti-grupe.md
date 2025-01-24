@@ -52,7 +52,7 @@
 | Baza podataka | | | | | 5 | 2 | |
 | Dijagram razreda | | | | 3 | | | |
 | Dijagram stanja | 0.5 | | | | | | |
-| Dijagram aktivnosti | | | | | | | |
+| Dijagram aktivnosti | 0.5 | | | | | | |
 | Dijagram komponenti | | | | | | | |
 | Korištene tehnologije i alati | | | | | | | |
 | Ispitivanje programskog rješenja | | | | | | | 3 |
