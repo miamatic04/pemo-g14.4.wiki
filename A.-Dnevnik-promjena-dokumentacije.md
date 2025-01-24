@@ -10,4 +10,5 @@
 | 0.8 | Dodan prikaz aktivnosti grupe | M.M. | 14.11.2024. |
 | 0.9 | Dodan dijagram razreda | S.T. | 15.11.2024. |
 | 1.0 | Dodani opisi sekvencijskih dijagrama, dodatni opis arhitekture, folderi s originalnim kodovima dijagrama i njihove slike| S.T. | 15.11.2024. |
+| 1.1 | Dodane tehnologije za implementaciju aplikacije i upute za puštanje u pogon | L.K. | 24.01.2025. |
 
