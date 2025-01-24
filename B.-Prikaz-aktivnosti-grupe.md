@@ -45,7 +45,7 @@
 | 6. (11.-17.11.) | implementacija frontenda za početnu stranicu (A.Š.), dodavanje responzivnosti (M.M), uređivanje dokumentacije (M.M., S.T., B.Š.), deployment aplikacije (L.K.) |
 | 14. (6.-12.1.) | implementacija frontenda za proizvode (A.Š.), implementacija backenda za događaje, trgovine, naredbe, recenzije (D.Ž.) |
 | 15. (13.-19.1.) | implementacija frontenda za događaje, popis trgovina, plaćanje (E.P.), implementacija backenda za proizvode, moderatora (D.Ž.), implementacija frontenda za recenzije, povijest kupovina, kvart (A.Š.), povezivanje frontenda i backenda (A.Š.), implementacija frontenda za trgovine, košaricu (M.M.) | 
-| 16. (20.-24.1.) | implementacija backenda za kvartove, forum, preporuke (D.Ž.), ispitivanje aplikacije (B.Š.), implementacija frontenda za forum, moderatora (E.P.), implementacija frontenda za admina (A.Š.), implementacija frontenda za dodavanje/uređivanje trgovina, proizvoda, događaja (M.M.), povezivanje frontenda i backenda (D.Ž.), deployment aplikacije (L.K.), uređivanje dokumentacije (L.K., B.Š., M.M.) |
+| 16. (20.-24.1.) | implementacija backenda za kvartove, forum, preporuke (D.Ž.), ispitivanje aplikacije (B.Š.), implementacija frontenda za forum, moderatora (E.P.), implementacija frontenda za admina (A.Š.), implementacija frontenda za dodavanje/uređivanje trgovina, proizvoda, događaja (M.M.), povezivanje frontenda i backenda (D.Ž.), deployment aplikacije (L.K.), uređivanje dokumentacije (L.K., B.Š., M.M., S.T.) |
 
 # Tablica aktivnosti
 | Komponenta | M.M. | A.Š. | L.K. | S.T. | B.Š. | D.Ž. | E.P. |
@@ -62,10 +62,10 @@
 | Dijagram razreda | | | | 3 | | | |
 | Dijagram stanja | 0.5 | | | | | | |
 | Dijagram aktivnosti | 0.5 | | | | | | |
-| Dijagram komponenti | | | | | | | |
+| Dijagram komponenti | | | | 2 | | | |
 | Korištene tehnologije i alati | | | | | | | |
 | Ispitivanje programskog rješenja | | | | | | | 3 |
-| Dijagram razmještaja | | | | | | | |
+| Dijagram razmještaja | | | | 2 | | | |
 | Upute za puštanje u pogon | | | | | | | |
 | Dnevnik sastajanja | 0.5 | | | | | | |
 | Zaključak i budući rad | 0.5 | | | | | | |
