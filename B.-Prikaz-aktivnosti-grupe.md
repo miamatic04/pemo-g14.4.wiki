@@ -60,8 +60,8 @@
 | Arhitektura i dizajn sustava | | | | 2 | 1 | | |
 | Baza podataka | | | | | 5 | 2 | |
 | Dijagram razreda | | | | 3 | | | |
-| Dijagram stanja | 0.5 | | | | | | |
-| Dijagram aktivnosti | 0.5 | | | | | | |
+| Dijagram stanja | 1 | | | 1 | | | |
+| Dijagram aktivnosti | 1 | | | 1 | | | |
 | Dijagram komponenti | | | | 2 | | | |
 | Korištene tehnologije i alati | | | 4 | | | | |
 | Ispitivanje programskog rješenja | | | | | | | 3 |
