@@ -73,7 +73,7 @@
 | Izrada prezentacije | | | | | | | 6 |
 | Izrada dizajna aplikacije | | | | | | | 25 |
 | Backend | | | 6 | | | 105 | |
-| Frontend | 18 | 12 | | | | | 80 |
+| Frontend | 25 | 12 | | | | | 80 |
 | Puštanje u pogon | | | 20 | | | | |
 
 
