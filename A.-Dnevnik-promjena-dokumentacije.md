@@ -12,4 +12,5 @@
 | 1.0 | Dodani opisi sekvencijskih dijagrama, dodatni opis arhitekture, folderi s originalnim kodovima dijagrama i njihove slike| S.T. | 15.11.2024. |
 | 1.1 | Dodane tehnologije za implementaciju aplikacije i upute za puštanje u pogon | L.K. | 24.01.2025. |
 | 1.2 | Dodani dijagram stanja i dijagram aktivnosti | M.M. | 24.01.2025. |
+| 1.3 | Dopunjen Prikaz aktivnosti grupe | M.M. | 24.01.2025. |
 
