@@ -68,7 +68,7 @@
 | Dijagram razmještaja | | | | | | | |
 | Upute za puštanje u pogon | | | | | | | |
 | Dnevnik sastajanja | 0.5 | | | | | | |
-| Zaključak i budući rad | | | | | | | |
+| Zaključak i budući rad | 0.5 | | | | | | |
 | Popis literature | 0.5 | | | | | | |
 | Izrada prezentacije | | | | | | | 6 |
 | Izrada dizajna aplikacije | | | | | | | 25 |
