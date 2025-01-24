@@ -29,6 +29,12 @@
 * Prisustvovali: A.Švenjak, M.Matić, D.Živković, E.Popović
 * Teme sastanka:
 > * raspodijela završnih zadataka za dosadašnji frontend
+5. sastanak:
+* Datum: 9. siječnja 2025.
+* Prisustvovali: A.Švenjak, E.Popović, M.Matić
+* Teme sastanka
+> * raspodijela zadataka za frontend
+
 # Plan rada
 | Tjedan | Aktivnost na projektu (angažirani članovi) |
 | -------- | -------- | 
